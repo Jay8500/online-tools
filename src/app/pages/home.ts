@@ -1,6 +1,6 @@
-import { isPlatformBrowser } from '@angular/common';
+import { isPlatformBrowser, Location } from '@angular/common';
 import { ToastService } from '../core/toast.service';
-import { afterNextRender, Component, computed, DestroyRef, inject, makeStateKey, PendingTasks, PLATFORM_ID, signal, TransferState } from '@angular/core';
+import { afterNextRender, Component, computed, DestroyRef, effect, inject, makeStateKey, PendingTasks, PLATFORM_ID, signal, TransferState } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { Router, RouterLink } from '@angular/router';
 import { Icon } from '../shared/icon';
@@ -557,6 +557,23 @@ export class Home {
     const destroy = inject(DestroyRef);
     // Prerender asks the live site for the most-used tools, so the page opens with the real list.
     if (!browser) inject(PendingTasks).run(() => this.loadPopular('https://tools.spreadapps.in'));
+    if (browser) {
+      // Back from a tool returns to the same type list or search (kept in the address: /?type=…&q=…)
+      const qp = new URLSearchParams(location.search);
+      const t = qp.get('type'), q = qp.get('q');
+      if (t && (t === 'all' || this.chips.some((c) => c.key === t))) this.tab.set(t);
+      if (q) this.q.set(q.slice(0, 60));
+      const loc = inject(Location);
+      effect(() => {
+        const p = new URLSearchParams(location.search); // keep other params (utm, news…)
+        if (this.tab() !== 'popular') p.set('type', this.tab());
+        else p.delete('type');
+        if (this.q().trim()) p.set('q', this.q().trim());
+        else p.delete('q');
+        const next = p.toString();
+        if (next !== location.search.slice(1)) loc.replaceState('/', next);
+      });
+    }
     else {
       const saved = this.transfer.get(POPULAR_KEY, null)?.map((p) => ALL_TOOLS.find((t) => t.path === p)).filter((t) => !!t);
       if (saved?.length) this.popular.set(saved);
