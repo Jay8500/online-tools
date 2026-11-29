@@ -8,7 +8,7 @@ import { Component, input } from '@angular/core';
     <img src="favicon.svg" alt="Spread Apps Tools logo" [width]="size()" [height]="size()" [style.width.px]="size()" [style.height.px]="size()" />
     <span class="whitespace-nowrap" [class]="textClass()">Spread Apps</span>
     @if (tag()) {
-      <span class="rounded-md bg-brand/10 px-1.5 max-[379px]:hidden py-0.5 text-[11px] leading-none font-bold text-brand uppercase">{{ tag() }}</span>
+      <span class="rounded-md bg-brand/10 px-1.5 max-[419px]:hidden py-0.5 text-[11px] leading-none font-bold text-brand uppercase">{{ tag() }}</span>
     }
   `,
 })

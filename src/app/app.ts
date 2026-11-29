@@ -46,8 +46,8 @@ import { NavBack } from './core/nav-back.service';
           <button type="button" class="story-ring" (click)="stories.showFrom($event)" (pointerenter)="stories.warm()" (pointerdown)="stories.warm()" aria-label="Spread Stories" title="Spread Stories" aria-haspopup="dialog">
             <span aria-hidden="true">🦚</span>
           </button>
-          <button type="button" class="btn-icon size-9 border-transparent bg-transparent text-[19px] leading-none" (click)="learn.showFrom($event)" (pointerenter)="learn.warm()" (pointerdown)="learn.warm()" aria-label="Spread Learn — universe, scientists, human body, first aid" title="Spread Learn" aria-haspopup="dialog">
-            <span aria-hidden="true">🔭</span>
+          <button type="button" class="btn-icon size-9 border-transparent bg-transparent" (click)="learn.showFrom($event)" (pointerenter)="learn.warm()" (pointerdown)="learn.warm()" aria-label="Spread Learn — universe, scientists, human body, first aid" title="Spread Learn" aria-haspopup="dialog">
+            <svg lucideIcon="telescope" [size]="18" />
           </button>
           <button type="button" class="btn-icon relative size-9 border-transparent bg-transparent" (click)="openNews($event)" (pointerenter)="warmNews()" (pointerdown)="warmNews()" aria-label="Latest news" title="Latest news" aria-haspopup="dialog">
             <svg lucideIcon="newspaper" [size]="18" />

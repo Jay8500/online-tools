@@ -1,5 +1,6 @@
 import {
   Bell,
+  Telescope,
   TrendingUp,
   TrendingDown,
   Heart,
@@ -106,6 +107,7 @@ export const ICONS: Record<string, IconNode> = {
   'layout-grid': LayoutGrid,
   newspaper: Newspaper,
   bell: Bell,
+  telescope: Telescope,
   users: Users,
   'calendar-days': CalendarDays,
   'message-square': MessageSquare,
