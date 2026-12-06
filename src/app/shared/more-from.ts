@@ -9,7 +9,8 @@ const PRODUCTS = [
   { name: 'Spread Apps AI-Lab', emoji: '🧪', line: 'Lab software: patient tokens, sample tracking, instant reports on WhatsApp', url: 'https://ailab.spreadapps.in/?ref=tools', logo: '', status: '', hidden: true },
   // status: shown as a small badge; set to '' when Circles is back online (its Supabase project is paused)
   { name: 'Circles', emoji: '⭕', logo: 'brand/circles-logo.svg', status: '🛠 Under maintenance', line: 'Project management app — every project, one circle', url: 'https://circles.spreadapps.in/?ref=tools', hidden: true },
-  // Developer products — same list as more-from-apps.ts in engine / pulse / pay
+  { name: 'Spread Studio', emoji: '🎬', logo: 'brand/studio-logo.svg', status: '', line: 'Make Shorts, record your screen, pretty screenshots', url: 'https://studio.spreadapps.in/?ref=tools', hidden: false },
+  // Developer products — same list as more-from-apps.ts in engine / pulse / pay / studio
   { name: 'Spread Engine', emoji: '⚙️', logo: 'brand/engine-logo.svg', status: '', line: 'A ready Angular app in one command', url: 'https://engine.spreadapps.in/?ref=tools', hidden: false },
   { name: 'Spread Pulse', emoji: '💓', logo: 'brand/pulse-logo.svg', status: '', line: 'Find out why your Node.js API is slow', url: 'https://pulse.spreadapps.in/?ref=tools', hidden: false },
   { name: 'Pay Guard', emoji: '🛡️', logo: 'brand/pay-logo.svg', status: '', line: 'See why payment webhooks fail — in plain English', url: 'https://pay.spreadapps.in/?ref=tools', hidden: false },
@@ -30,7 +31,7 @@ const SHOW_LAB = !PRODUCTS[0].hidden;
     } @else if (shown.length) {
       <section class="mx-auto max-w-6xl px-4 pb-6 text-sm" aria-labelledby="more-from-h">
         <p id="more-from-h" class="mb-2 text-xs font-semibold tracking-wide text-muted uppercase">More from Spread Apps</p>
-        <div class="grid gap-2" [class.sm:grid-cols-2]="shown.length > 1" [class.lg:grid-cols-3]="shown.length > 2">
+        <div class="grid gap-2" [class.sm:grid-cols-2]="shown.length > 1" [class.lg:grid-cols-3]="shown.length === 3" [class.lg:grid-cols-4]="shown.length > 3">
           @for (p of shown; track p.name) {
             <a [href]="p.url" target="_blank" rel="noopener" class="flex items-center gap-3 rounded-xl border border-line px-3 py-2 hover:border-brand/50">
               @if (p.logo) { <img [src]="p.logo" alt="" width="32" height="32" class="size-8 shrink-0 rounded-lg" loading="lazy" /> } @else { <span class="text-2xl" aria-hidden="true">{{ p.emoji }}</span> }
