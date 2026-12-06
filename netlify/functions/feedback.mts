@@ -17,7 +17,7 @@ const SITES: { re: RegExp; url: string; product: string; from: string }[] = [
   { re: /^https:\/\/(tools\.spreadapps\.in|[a-z0-9-]+--spreadapps-tools\.netlify\.app|spreadapps-tools\.netlify\.app)$/, url: 'https://tools.spreadapps.in', product: 'Spread Apps Tools', from: 'tools' },
   { re: /^https:\/\/(pulse\.spreadapps\.in|[a-z0-9-]+--spreadapps-pulse\.netlify\.app|spreadapps-pulse\.netlify\.app)$/, url: 'https://pulse.spreadapps.in', product: 'Spread Pulse', from: 'feedback' },
   { re: /^https:\/\/(pay\.spreadapps\.in|[a-z0-9-]+--spreadapps-pay\.netlify\.app|spreadapps-pay\.netlify\.app)$/, url: 'https://pay.spreadapps.in', product: 'Pay Guard', from: 'feedback' },
-  { re: /^https://(studio.spreadapps.in|[a-z0-9-]+--spreadapps-studio.netlify.app|spreadapps-studio.netlify.app)$/, url: 'https://studio.spreadapps.in', product: 'Spread Studio', from: 'feedback' },
+  { re: /^https:\/\/(studio\.spreadapps\.in|[a-z0-9-]+--spreadapps-studio\.netlify\.app|spreadapps-studio\.netlify\.app)$/, url: 'https://studio.spreadapps.in', product: 'Spread Studio', from: 'feedback' },
 ];
 const TOOLS = SITES[0]!;
 
