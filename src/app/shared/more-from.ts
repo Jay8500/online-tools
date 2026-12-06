@@ -9,7 +9,6 @@ const PRODUCTS = [
   { name: 'Spread Apps AI-Lab', emoji: '🧪', line: 'Lab software: patient tokens, sample tracking, instant reports on WhatsApp', url: 'https://ailab.spreadapps.in/?ref=tools', logo: '', status: '', hidden: true },
   // status: shown as a small badge; set to '' when Circles is back online (its Supabase project is paused)
   { name: 'Circles', emoji: '⭕', logo: 'brand/circles-logo.svg', status: '🛠 Under maintenance', line: 'Project management app — every project, one circle', url: 'https://circles.spreadapps.in/?ref=tools', hidden: true },
-  { name: 'Setu', emoji: '🌉', logo: 'brand/setu-logo.svg', status: '🚀 Coming soon', line: 'India’s bridge to people, skills & work — profiles, Q&A, genuine jobs', url: 'https://setu.spreadapps.in/?ref=tools', hidden: true },
 ];
 const SHOWN = PRODUCTS.filter((p) => !p.hidden);
 /** The AI-Lab line on health pages follows the AI-Lab switch above */
