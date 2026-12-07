@@ -5,6 +5,7 @@ import { Component, input } from '@angular/core';
  * never placed next to an ad slot (AdSense policy). `footer` = small strip; `health` = one AI-Lab line.
  */
 const PRODUCTS = [
+  { name: 'Spread Apps Khata', emoji: '📒', line: 'Digital khata book for small shops: credit, stock and orders', url: 'https://khata.spreadapps.in/?ref=tools', logo: 'brand/khata-logo.svg', status: '', hidden: false },
   { name: 'Spread Apps AI-Lab', emoji: '🧪', line: 'Lab software: patient tokens, sample tracking, instant reports on WhatsApp', url: 'https://ailab.spreadapps.in/?ref=tools', logo: 'brand/ailab-logo.png', status: '', hidden: false },
   // status: shown as a small badge; set to '' when Circles is back online (its Supabase project is paused)
   { name: 'Circles', emoji: '⭕', logo: 'brand/circles-logo.svg', status: '🛠 Under maintenance', line: 'Project management app — every project, one circle', url: 'https://circles.spreadapps.in/?ref=tools', hidden: true },
