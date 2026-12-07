@@ -26,7 +26,7 @@ const UPDATED = '19 November 2026';
       <h2>Who we are</h2>
       <p>
         Spread Apps Tools (tools.spreadapps.in) is run by <strong>{{ site.operator }}</strong>, an independent developer based in
-        {{ site.location }}, under the brand name Spread Apps. Email: <a [href]="'mailto:' + site.email">{{ site.email }}</a>.
+        {{ site.location }}, under the brand name Spread Apps. To reach us, use the <a routerLink="/contact">contact page</a>.
       </p>
 
       <h2>1. Files and data you use in the tools</h2>
@@ -95,7 +95,7 @@ const UPDATED = '19 November 2026';
       <p>
         Under India’s Digital Personal Data Protection Act, 2023 you may ask us what personal data we hold about you, ask for it
         to be corrected or deleted, and raise a grievance. Grievance contact: {{ site.operator }},
-        <a [href]="'mailto:' + site.email">{{ site.email }}</a> (or the <a routerLink="/contact">contact page</a>). We reply within 30 days.
+        through the <a routerLink="/contact">contact page</a> (choose any topic and write “Privacy” in the message). We reply within 30 days.
       </p>
       <div class="not-prose my-4 rounded-2xl border border-line bg-surface-2 p-4">
         <p class="font-semibold text-ink">🗑️ Delete my data on this device</p>
@@ -169,7 +169,7 @@ export class Privacy {
       <h2>Ads and links</h2>
       <p>We show ads from Google AdSense. We are not responsible for advertisers’ products or for other websites we link to.</p>
       <h2>Law</h2>
-      <p>These terms are governed by the laws of India; courts in Hyderabad, Telangana have jurisdiction. Questions? Email <a [href]="'mailto:' + site.email">{{ site.email }}</a> or use the <a routerLink="/contact">contact page</a>.</p>
+      <p>These terms are governed by the laws of India; courts in Hyderabad, Telangana have jurisdiction. Questions? Use the <a routerLink="/contact">contact page</a>.</p>
     </article>
   `,
 })

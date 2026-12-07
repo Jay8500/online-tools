@@ -8,8 +8,7 @@ export const SITE = {
   owner: 'Spread Apps',
   /** Person behind the brand (no company registered yet). */
   operator: 'Jaya Krishna Lakkoju',
-  location: 'Hyderabad, Telangana, India',
-  email: 'jay.lakkoju@gmail.com',
+  location: 'Secunderabad, Telangana, India',
   /** GA4 measurement ID, e.g. 'G-ABC123XYZ' (loaded only after analytics consent). */
   ga4Id: 'G-DXSGQK0JV0',
   /** AdSense publisher ID, e.g. 'ca-pub-1234567890123456'. */

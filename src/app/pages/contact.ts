@@ -15,8 +15,7 @@ const NAME_RE = /^[\p{L}][\p{L} .'-]{1,59}$/u;
   template: `
     <div class="mx-auto max-w-xl">
       <h1 class="text-xl font-bold sm:text-2xl">Contact us</h1>
-      <p class="mt-1 text-sm text-muted">Found a wrong exam size, a bug, or want a new tool? Write to us — we reply within 2 working days.
-        You can also email <a class="font-medium text-brand underline" [href]="'mailto:' + site.email">{{ site.email }}</a>.</p>
+      <p class="mt-1 text-sm text-muted">Found a wrong exam size, a bug, or want a new tool? Write to us — we reply within 2 working days.</p>
 
       @if (sent()) {
         <div class="card animate-fade-up mt-4 flex items-start gap-3 p-4">
