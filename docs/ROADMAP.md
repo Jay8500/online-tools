@@ -24,7 +24,7 @@ No database, no login — files are processed in the browser.
 - [ ] AdSense → Privacy & messaging: create the Google-certified CMP message (EEA/UK) → then set `useGoogleCmp: true`
 - [x] GA4 property "SpreadApps Tools" (G-DXSGQK0JV0) — loads only after "Accept all"; tool_use events on download/share
 - [x] Search Console: covered by existing domain property sc-domain:spreadapps.in; sitemap submitted 2026-10-19 (first status "Couldn't fetch" = normal, recheck); indexing requested for /ssc-photo-resize
-- [x] Operator details on Privacy/Terms/About/Contact: Lakkoju Jaya Krishna, Hyderabad, Telangana, jay.lakkoju@gmail.com (no company yet — update when registered)
+- [x] Operator details on Privacy/Terms/About/Contact: Jaya Krishna Lakkoju, Hyderabad, Telangana, jay.lakkoju@gmail.com (no company yet — update when registered)
 - [ ] (on hold) contact@spreadapps.in via ImprovMX — site shows jay.lakkoju@gmail.com for now (owner choice 2026-10-19)
 - [ ] Netlify form notifications → set the email that receives contact messages (Site → Forms → Notifications)
 

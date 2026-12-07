@@ -127,7 +127,7 @@ import { NavBack } from './core/nav-back.service';
       @defer (on idle) { <app-more-from /> }
       <div class="border-t border-line px-4 py-3"><app-benefits [center]="true" /></div>
       <p class="border-t border-line px-4 py-3 text-center text-xs text-muted">
-        © {{ year }} <a href="https://spreadapps.in" class="font-semibold hover:text-brand">Spread Apps™</a> · Lakkoju Jaya Krishna · All rights reserved · Made in India
+        © {{ year }} <a href="https://spreadapps.in" class="font-semibold hover:text-brand">Spread Apps™</a> · Jaya Krishna Lakkoju · All rights reserved · Made in India
         <span class="mt-1 block font-mono text-[11px] opacity-80" [title]="'Build ' + ver.commit">v{{ ver.version }} · {{ ver.built }}</span>
       </p>
     </footer>
