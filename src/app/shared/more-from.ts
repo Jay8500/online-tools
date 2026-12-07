@@ -8,7 +8,8 @@ const PRODUCTS = [
   { name: 'Spread Apps Khata', emoji: '📒', line: 'Digital khata book for small shops: credit, stock and orders', url: 'https://khata.spreadapps.in/?ref=tools', logo: 'brand/khata-logo.svg', status: '', hidden: false },
   { name: 'Spread Apps AI-Lab', emoji: '🧪', line: 'Lab software: patient tokens, sample tracking, instant reports on WhatsApp', url: 'https://ailab.spreadapps.in/?ref=tools', logo: 'brand/ailab-logo.png', status: '', hidden: false },
   // status: shown as a small badge; set to '' when Circles leaves testing (Play Store release)
-  { name: 'Circles', emoji: '⭕', logo: 'brand/circles-logo.svg', status: '🧪 In testing', line: 'Project management app — every project, one circle', url: 'https://circles.spreadapps.in/?ref=tools', hidden: false },
+  { name: 'Circles', emoji: '⭕', logo: 'brand/circles-logo.svg', status: '🧪 In testing', line: 'Team tracker for small teams + the Spread Apps help desk', url: 'https://circles.spreadapps.in/?ref=tools', hidden: false },
+  { name: 'DB Spread Bot', emoji: '🤖', logo: 'brand/dbbot-logo.svg', status: '', line: 'Ask your Supabase database questions in plain English', url: 'https://dbbot.spreadapps.in/?ref=tools', hidden: false },
   { name: 'Spread Studio', emoji: '🎬', logo: 'brand/studio-logo.svg', status: '', line: 'Make Shorts, record your screen, pretty screenshots', url: 'https://studio.spreadapps.in/?ref=tools', hidden: false },
   // Developer products — same list as more-from-apps.ts in engine / pulse / pay / studio
   { name: 'Spread Engine', emoji: '⚙️', logo: 'brand/engine-logo.svg', status: '', line: 'A ready Angular app in one command', url: 'https://engine.spreadapps.in/?ref=tools', hidden: false },
