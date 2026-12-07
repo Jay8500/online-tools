@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, input } from '@angular/core';
+import { ChangeDetectionStrategy, Component, afterNextRender, input, signal } from '@angular/core';
 
 /** Tools that have their own drawn poster (others show their big icon instead). */
 export const POSTER_PATHS = new Set(['resize-image-to-kb', 'gold-price-calculator', 'petrol-diesel-price', 'weather', 'emi-calculator', 'merge-pdf', 'telugu-panchangam', 'holiday-calendar', 'travel-planner', 'ott-subscription-prices', 'festival-wishes-card', 'games/chess', 'mobile-recharge-plans', 'ifsc-code-finder', 'ssc-photo-resize', 'petrol-bunk-near-me']);
@@ -35,7 +35,9 @@ export const POSTER_PATHS = new Set(['resize-image-to-kb', 'gold-price-calculato
     @media (prefers-reduced-motion: reduce) { .fl, .sh, .sp, .rd, .dr, .pp1, .pp2, .pp3, .bl, .br, .sw { animation: none; } .dr { stroke-dashoffset: 0; } }
   `,
   template: `
-    <svg viewBox="0 0 120 120">
+    <svg viewBox="0 0 120 120" aria-hidden="true">
+      <!-- Drawn only in the browser: the prerendered page (what Google and link previews read) has no stray poster text like "20 KB" or Sudoku digits. -->
+      @if (ready()) {
       @switch (path()) {
         @case ('resize-image-to-kb') {
           <g class="fl">
@@ -200,11 +202,16 @@ export const POSTER_PATHS = new Set(['resize-image-to-kb', 'gold-price-calculato
           <ellipse cx="60" cy="100" rx="26" ry="6" fill="#000" opacity=".25" />
         }
       }
+      }
     </svg>
   `,
 })
 export class PosterArt {
   readonly path = input.required<string>();
+  protected readonly ready = signal(false);
+  constructor() {
+    afterNextRender(() => this.ready.set(true));
+  }
   protected readonly rays = [0, 45, 90, 135, 180, 225, 270, 315];
   protected readonly board = [0, 2, 4, 6, 9, 11, 13, 15].map((i) => ({ x: 40 + (i % 4) * 16 + (Math.floor(i / 8) % 2) * 8, y: 104 + Math.floor(i / 8) * 8 }));
   protected readonly bars = [{ x: 47, y: 62 }, { x: 55, y: 54 }, { x: 63, y: 46 }, { x: 71, y: 38 }];
